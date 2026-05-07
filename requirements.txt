@@ -1,0 +1,2 @@
+plyer>=2.1.0
+tkcalendar>=1.6.1
